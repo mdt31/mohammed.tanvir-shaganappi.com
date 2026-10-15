@@ -5,6 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mohammed Tanvir — Vehicle Sales Consultant | Shaganappi GM, Calgary</title>
 <meta name="description" content="A considered way to buy your next Chevrolet, GMC or Buick. Mohammed Tanvir, Vehicle Sales Consultant at Shaganappi GM, Calgary.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mdt31.github.io/mohammed.tanvir-shaganappi.com/">
+<meta property="og:title" content="Mohammed Tanvir — Vehicle Sales Consultant, Shaganappi GM">
+<meta property="og:description" content="Chevrolet, GMC and Buick in Calgary. Honest guidance, a fair number on your trade, and a payment that fits. Direct: (825) 475-6563.">
+<meta property="og:image" content="https://mdt31.github.io/mohammed.tanvir-shaganappi.com/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mohammed Tanvir, Vehicle Sales Consultant at Shaganappi GM, Calgary">
+<meta property="og:locale" content="en_CA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mdt31.github.io/mohammed.tanvir-shaganappi.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -64,6 +75,8 @@ header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:40
 header.s{background:rgba(11,24,41,.93);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(217,188,126,.22)}
 header .w{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
 .brand{display:flex;align-items:center;gap:14px}
+.brand .bt{display:flex;flex-direction:column;line-height:1.15}
+.brand .bt i{font-family:var(--serif);font-style:italic;font-size:15px;letter-spacing:.04em;color:var(--goldL);margin-top:3px}
 .mono{width:40px;height:40px;border:1px solid var(--goldL);display:grid;place-items:center;font-family:var(--serif);font-size:19px;color:var(--goldL);letter-spacing:.04em}
 .brand b{font-family:var(--serif);font-weight:400;font-size:19px;letter-spacing:.22em;text-transform:uppercase}
 header nav{display:flex;align-items:center;gap:34px}
@@ -71,7 +84,7 @@ header nav a{font-size:11px;letter-spacing:.28em;text-transform:uppercase;opacit
 header nav a:hover{opacity:1;color:var(--goldL)}
 header .tel{opacity:1;color:var(--goldL)}
 @media (max-width:980px){header nav a.n{display:none}}
-@media (max-width:480px){.brand b{font-size:15px;letter-spacing:.16em}header .tel{display:none}}
+@media (max-width:480px){.brand b{font-size:15px;letter-spacing:.16em}.brand .bt i{font-size:13px}header .tel{display:none}}
 
 /* hero */
 .hero{position:relative;padding:calc(76px + clamp(40px,7vw,90px)) 0 clamp(80px,10vw,130px);overflow:hidden;background:radial-gradient(80% 60% at 72% 35%,#0F2036 0%,#070F1C 60%,#050B15 100%)}
@@ -185,6 +198,7 @@ input[type=range]::-webkit-slider-runnable-track{height:1px;background:var(--hai
 input[type=range]::-moz-range-track{height:1px;background:var(--hair)}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--navy);border:2px solid var(--goldL);margin-top:-9px}
 input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--navy);border:2px solid var(--goldL)}
+.fld select{-webkit-appearance:none;appearance:none;width:100%;min-height:44px;padding:0 36px 0 12px;border:1px solid var(--hair);border-radius:0;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2355647A' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 14px center;color:var(--text);font:400 15px/1.2 var(--sans);cursor:pointer}
 .terms{display:flex;gap:6px;flex-wrap:wrap}
 .terms button{min-height:44px;min-width:56px;padding:0 12px;border:1px solid var(--hair);background:transparent;color:var(--soft);cursor:pointer;font-size:13px}
 .terms button[aria-pressed="true"]{background:var(--navy);color:var(--light);border-color:var(--navy)}
@@ -236,6 +250,8 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 /* contact */
 .con{padding:clamp(100px,13vw,170px) 0;background:radial-gradient(90% 70% at 20% 0%,#15294A 0%,#0B1829 60%)}
 .con .g{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(52px,8vw,120px)}
+.con .g>*{min-width:0}.con a{overflow-wrap:anywhere}
+@media (max-width:860px){.con .g{grid-template-columns:1fr}}
 .con h2{margin:22px 0}
 .con .lead{color:var(--lightSoft);margin:0 0 44px;max-width:400px}
 .dl{border-top:1px solid var(--hairD)}
@@ -249,6 +265,10 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .helper{font-family:var(--serif);font-style:italic;font-size:23px;margin:0 0 34px}
 .fg{display:grid;grid-template-columns:1fr 1fr;gap:32px}
 .fg .full{grid-column:1/-1}
+.fg select{-webkit-appearance:none;appearance:none;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%239DB0C8' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 4px center;border:0;border-bottom:1px solid #2E4466;border-radius:0;color:var(--light);font:300 17px/1.5 var(--sans);padding:10px 24px 10px 0;min-height:48px;width:100%;cursor:pointer;letter-spacing:0;text-transform:none}
+.fg select option{color:#0B1829;background:#fff}
+.cnote{font-size:13px;line-height:1.6;color:var(--goldD);margin:10px 0 0;display:none}
+.cnote.on{display:block}
 @media (max-width:560px){.fg{grid-template-columns:1fr}}
 .fg label{display:flex;flex-direction:column;gap:6px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--lightSoft)}
 .fg input,.fg textarea{background:transparent;border:0;border-bottom:1px solid #2E4466;border-radius:0;color:var(--light);font:300 17px/1.5 var(--sans);padding:10px 0;min-height:48px;width:100%;transition:border-color .3s}
@@ -275,7 +295,7 @@ footer .r{max-width:420px}
 
 <header id="hdr">
 <div class="w">
-<a class="brand" href="#top"><span class="mono">MT</span><b>Mohammed Tanvir</b></a>
+<a class="brand" href="#top"><span class="mono">MT</span><span class="bt"><b>Mohammed Tanvir</b><i>Your Car Guy for Life</i></span></a>
 <nav>
 <a class="n" href="#match">Find your vehicle</a>
 <a class="n" href="#reviews">Reviews</a>
@@ -350,7 +370,7 @@ footer .r{max-width:420px}
 <h3 id="rTitle"></h3>
 <p class="why" id="rWhy"></p>
 <div class="models" id="rModels"></div>
-<div class="acts"><a class="btn" href="#contact" id="rBook" data-tab="drive">Book a test drive</a><button class="again" id="again" type="button">Start over</button></div>
+<div class="acts"><a class="btn" href="#contact" id="rBook" data-tab="match">Send me these picks</a><button class="again" id="again" type="button">Start over</button></div>
 </div>
 </div>
 </div>
@@ -398,7 +418,10 @@ footer .r{max-width:420px}
 <span class="cap">Payment estimator</span>
 <h3>What would it <em>cost me?</em></h3>
 <div class="fld"><label for="cp">Vehicle price <output id="op"></output></label><input type="range" id="cp" min="20000" max="120000" step="500" value="50000"></div>
-<div class="fld"><label for="cd">Down payment + trade <output id="od"></output></label><input type="range" id="cd" min="0" max="40000" step="500" value="5000"></div>
+<div class="fld"><label for="cd">Value of your trade-in vehicle <output id="od"></output></label><input type="range" id="cd" min="0" max="80000" step="500" value="5000"></div>
+<div class="fld"><label for="cb">Existing vehicle loan balance <output id="ob"></output></label><input type="range" id="cb" min="0" max="60000" step="500" value="0"></div>
+<div class="fld"><label for="cx">Province of registration <output id="ox"></output></label><select id="cx"><option value="AB" selected>Alberta</option><option value="BC">British Columbia</option><option value="SK">Saskatchewan</option><option value="MB">Manitoba</option><option value="ON">Ontario</option><option value="QC">Quebec</option><option value="NB">New Brunswick</option><option value="NS">Nova Scotia</option><option value="PE">Prince Edward Island</option><option value="NL">Newfoundland and Labrador</option><option value="YT">Yukon</option><option value="NT">Northwest Territories</option><option value="NU">Nunavut</option></select></div>
+<div class="fld"><label for="cc">Your credit</label><select id="cc"><option value="">Choose one (optional)</option><option>Excellent</option><option>Good</option><option>Fair</option><option>Rebuilding my credit</option><option>New to Canada</option><option>Not sure</option></select><p class="cnote" id="cnote">You’re in the right place. Credit challenges and newcomer situations are common, and there are often more options than people expect. Tap “Get my real numbers” and I’ll walk you through them, privately.</p></div>
 <div class="fld"><label for="cr">Interest rate <output id="or"></output></label><input type="range" id="cr" min="0" max="12" step="0.1" value="6.9"></div>
 <div class="fld"><label>Term</label><div class="terms" id="terms"><button type="button" data-m="48" aria-pressed="false">48</button><button type="button" data-m="60" aria-pressed="false">60</button><button type="button" data-m="72" aria-pressed="false">72</button><button type="button" data-m="84" aria-pressed="true">84</button><button type="button" data-m="96" aria-pressed="false">96</button></div></div>
 </div>
@@ -406,7 +429,8 @@ footer .r{max-width:420px}
 <span class="cap">Estimated bi-weekly</span>
 <div class="pay" id="pay">$0<small>/bi-wk</small></div>
 <div class="sub2" id="pay2"></div>
-<p class="fine">Estimate only, before GST and fees. Actual rates and terms depend on credit approval and current programs — I'll get you real numbers.</p>
+<div class="sub2" id="pay3" style="margin-top:6px;font-size:13px"></div>
+<p class="fine">Estimate only, before dealer fees. Sales tax is estimated on the price after your trade-in, and any remaining balance on your current vehicle is added to the amount financed. Actual rates and terms depend on credit approval and current programs — I'll get you real numbers.</p>
 <a class="btn" href="#contact" data-tab="finance">Get my real numbers</a>
 </div>
 </div>
@@ -468,6 +492,7 @@ footer .r{max-width:420px}
 <button type="button" role="tab" data-t="drive" aria-selected="true">Test drive</button>
 <button type="button" role="tab" data-t="trade" aria-selected="false">Trade-in</button>
 <button type="button" role="tab" data-t="finance" aria-selected="false">Financing</button>
+<button type="button" role="tab" data-t="notify" aria-selected="false">Notify me</button>
 </div>
 <p class="helper" id="helper"></p>
 <div class="fg">
@@ -475,9 +500,14 @@ footer .r{max-width:420px}
 <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="(403) 000-0000"></label>
 <label class="full">Email<input name="email" type="email" autocomplete="email" placeholder="you@email.com"></label>
 <label class="full"><span id="vlabel"></span><input name="vehicle" id="vehicle" type="text"></label>
+<label class="full" id="budgetWrap" hidden>Maximum budget<input name="budget" type="text" inputmode="numeric" placeholder="e.g. $70,000 or $450 bi-weekly"></label>
+<label>When are you looking to buy?<select name="timeframe"><option value="">Choose one</option><option>This week</option><option>Within a month</option><option>1–3 months</option><option>Just researching</option></select></label>
+<label>Best way to reach you<select name="contact"><option value="">Choose one</option><option>Call</option><option>Text</option><option>Email</option></select></label>
 <label class="full">Notes<textarea name="msg" id="msg" placeholder="Timing, budget, questions"></textarea></label>
 </div>
-<div class="send"><button class="btn" type="submit" id="submit"></button><small>Opens an email addressed to me.</small></div>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<div class="send"><button class="btn" type="submit" id="submit"></button><small id="sendNote">Sent straight to my inbox — I'll reply personally.</small></div>
+<p id="formStatus" role="status" aria-live="polite" style="margin-top:14px;font-size:14px"></p>
 </form>
 </div>
 </section>
@@ -508,16 +538,30 @@ footer .r{max-width:420px}
   var T={
     drive:{h:"Choose a vehicle and a time — it will be ready for you.",l:"Vehicle of interest",p:"e.g. GMC Sierra Denali",s:"Request test drive",subj:"Test drive request"},
     trade:{h:"Share your vehicle's details for a no-pressure appraisal.",l:"Your current vehicle",p:"Year, make, model, kilometres",s:"Request appraisal",subj:"Trade-in appraisal request"},
-    finance:{h:"Tell me what you're considering — I'll prepare finance and lease options.",l:"Vehicle you're considering",p:"e.g. Buick Enclave Avenir",s:"Request quote",subj:"Financing quote request"}
+    finance:{h:"Tell me what you're considering — I'll prepare finance and lease options.",l:"Vehicle you're considering",p:"e.g. Buick Enclave Avenir",s:"Request quote",subj:"Financing quote request"},
+    notify:{h:"Looking for something specific? I'll let you know the moment it arrives.",l:"Vehicle you're waiting for",p:"e.g. 2025 GMC Sierra AT4, black",s:"Notify me",subj:"Vehicle alert request"},
+    match:{h:"Your matchmaker picks are below — I'll put together options and pricing for you.",l:"Vehicles you're interested in",p:"From the matchmaker",s:"Send me these picks",subj:"Matchmaker picks request"}
   };
   var cur='drive';
-  function setTab(t){if(!T[t])return;cur=t;$$('.tabs button').forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===t?'true':'false')});$('#helper').textContent=T[t].h;$('#vlabel').textContent=T[t].l;$('#vehicle').placeholder=T[t].p;$('#submit').textContent=T[t].s}
+  function setTab(t){if(!T[t])return;cur=t;$$('.tabs button').forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===t?'true':'false')});$('#helper').textContent=T[t].h;$('#vlabel').textContent=T[t].l;$('#vehicle').placeholder=T[t].p;$('#submit').textContent=T[t].s;$('#budgetWrap').hidden=t!=='notify'}
   setTab('drive');
   $$('.tabs button').forEach(function(b){b.addEventListener('click',function(){setTab(b.dataset.t)})});
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-tab]');if(a)setTab(a.dataset.tab)});
   $('#lead').addEventListener('submit',function(e){e.preventDefault();var f=e.target,v=function(n){return (f.elements[n].value||'').trim()};
-    var body='Name: '+v('name')+'\nPhone: '+v('phone')+'\nEmail: '+v('email')+'\n'+T[cur].l+': '+v('vehicle')+'\n\n'+v('msg');
-    window.location.href='mailto:Mohammed.Tanvir@shaganappi.com?subject='+encodeURIComponent(T[cur].subj+(v('name')?' — '+v('name'):''))+'&body='+encodeURIComponent(body)});
+    var st=$('#formStatus'),btn=$('#submit'),subj=T[cur].subj+(v('name')?' — '+v('name'):'');
+    if(v('_honey'))return;
+    if(!v('name')||(!v('phone')&&!v('email'))){st.style.color='#E9A28C';st.textContent='Please add your name and a phone number or email so I can reach you.';return}
+    if(v('email')&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email'))){st.style.color='#E9A28C';st.textContent='That email address doesn’t look quite right.';return}
+    var body='Name: '+v('name')+'\nPhone: '+v('phone')+'\nEmail: '+v('email')+'\nBest way to reach: '+v('contact')+'\nBuying timeframe: '+v('timeframe')+'\n'+T[cur].l+': '+v('vehicle')+(cur==='notify'?'\nMaximum budget: '+v('budget'):'')+'\n\n'+v('msg');
+    var fallback=function(){window.location.href='mailto:Mohammed.Tanvir@shaganappi.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body)};
+    var label=btn.textContent;btn.disabled=true;btn.textContent='Sending…';st.style.color='';st.textContent='';
+    var data={_subject:subj,_template:'table',_captcha:'false','Request type':T[cur].subj,Name:v('name'),Phone:v('phone'),Email:v('email')};
+    data['Best way to reach']=v('contact');data['Buying timeframe']=v('timeframe');data[T[cur].l]=v('vehicle');if(cur==='notify')data['Maximum budget']=v('budget');data.Notes=v('msg');if(v('email'))data._replyto=v('email');
+    fetch('https://formsubmit.co/ajax/Mohammed.Tanvir@shaganappi.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=='true')throw j;return j})})
+      .then(function(){f.reset();setTab(cur);st.style.color='';st.textContent='Thank you'+(data.Name?', '+data.Name.split(' ')[0]:'')+' — your request is in. I’ll be in touch shortly.'})
+      .catch(function(){st.style.color='#E9A28C';st.textContent='Something went wrong sending online, so I’ve opened an email for you instead.';fallback()})
+      .then(function(){btn.disabled=false;btn.textContent=label})});
 
   // matchmaker
   var R={
@@ -533,7 +577,8 @@ footer .r{max-width:420px}
     if(p==='any'){list=u.gas[t].slice(0,2).concat(u.ev[t].slice(0,1))}else list=u[p][t];
     $('#rTitle').textContent=u.t+(p==='ev'?' — Electric':'');$('#rWhy').textContent=u.w;
     $('#rModels').innerHTML='';list.forEach(function(m){var s=document.createElement('span');s.textContent=m;$('#rModels').appendChild(s)});
-    $('#rBook').onclick=function(){setTab('drive');$('#vehicle').value=list[0];$('#msg').value='Matchmaker suggested: '+list.join(', ')};
+    var L={city:'Everyday driving',family:'Family',work:'Work & towing',adv:'Adventure',gas:'Gas',ev:'Electric',any:'Open to both',value:'Smart value',lux:'Premium comfort'};
+    $('#rBook').onclick=function(){setTab('match');$('#vehicle').value=list.join(', ');$('#msg').value='Matchmaker answers — Use: '+L[ans[0]]+' · Power: '+L[p]+' · Priority: '+L[t]};
     show(3)}
   $('#again').addEventListener('click',function(){ans=[];show(0)});
 
@@ -545,12 +590,19 @@ footer .r{max-width:420px}
   go(0);restart();
 
   // calculator
-  var cp=$('#cp'),cd=$('#cd'),cr=$('#cr'),m=84,fmt=function(n){return '$'+Math.round(n).toLocaleString('en-CA')};
+  var cp=$('#cp'),cd=$('#cd'),cb=$('#cb'),cr=$('#cr'),cx=$('#cx'),cc=$('#cc'),m=84,
+    TX={AB:[5,0,'GST'],BC:[5,7,'GST + PST'],SK:[5,6,'GST + PST'],MB:[5,7,'GST + RST'],ON:[13,0,'HST'],QC:[5,9.975,'GST + QST'],NB:[15,0,'HST'],NS:[14,0,'HST'],PE:[15,0,'HST'],NL:[15,0,'HST'],YT:[5,0,'GST'],NT:[5,0,'GST'],NU:[5,0,'GST']},
+    bcPst=function(p){return p<55000?7:p<56000?8:p<57000?9:p<125000?10:p<150000?15:20},fmt=function(n){return '$'+Math.round(n).toLocaleString('en-CA')};
   $$('#terms button').forEach(function(b){b.addEventListener('click',function(){m=+b.dataset.m;$$('#terms button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});calc()})});
-  function calc(){var P=Math.max(0,+cp.value-+cd.value),r=+cr.value/100/12,mo=r?P*r/(1-Math.pow(1+r,-m)):P/m,bw=mo*12/26;
-    $('#op').textContent=fmt(+cp.value);$('#od').textContent=fmt(+cd.value);$('#or').textContent=(+cr.value).toFixed(1)+'%';
-    $('#pay').innerHTML=fmt(bw)+'<small>/bi-wk</small>';$('#pay2').textContent='About '+fmt(mo)+' per month over '+m+' months';}
-  [cp,cd,cr].forEach(function(x){x.addEventListener('input',calc)});calc();
+  function calc(){var t=TX[cx.value]||TX.AB,pst=cx.value==='BC'?bcPst(+cp.value):t[1],rate=t[0]+pst,taxable=Math.max(0,+cp.value-+cd.value),tax=taxable*rate/100,P=taxable+tax+ +cb.value,r=+cr.value/100/12,mo=r?P*r/(1-Math.pow(1+r,-m)):P/m,bw=mo*12/26;
+    $('#op').textContent=fmt(+cp.value);$('#od').textContent=fmt(+cd.value);$('#ob').textContent=fmt(+cb.value);$('#or').textContent=(+cr.value).toFixed(1)+'%';$('#ox').textContent=+rate.toFixed(3)+'%';
+    $('#pay').innerHTML=fmt(bw)+'<small>/bi-wk</small>';$('#pay2').textContent='About '+fmt(mo)+' per month over '+m+' months';
+    $('#pay3').innerHTML='Sales tax ('+t[2]+' '+(+rate.toFixed(3))+'%): '+fmt(tax)+'<br>Amount financed: '+fmt(P);
+    window.__calc='Calculator estimate — Price '+fmt(+cp.value)+', trade-in value '+fmt(+cd.value)+', existing loan balance '+fmt(+cb.value)+(cc.value?', credit: '+cc.value:'')+', '+cx.options[cx.selectedIndex].text+' tax '+fmt(tax)+', '+(+cr.value).toFixed(1)+'% over '+m+' months: about '+fmt(bw)+' bi-weekly ('+fmt(mo)+'/mo), amount financed '+fmt(P)+'.';}
+  [cp,cd,cb,cr,cx].forEach(function(x){x.addEventListener('input',calc)});cx.addEventListener('change',calc);cc.addEventListener('change',function(){$('#cnote').classList.toggle('on',/Rebuilding|New to|Fair/.test(cc.value));calc()});calc();
+  // "Get my real numbers" carries the calculator figures into the form notes
+  var gb=document.querySelector('#payments a[data-tab="finance"]');
+  if(gb)gb.addEventListener('click',function(){var n=$('#msg');if(window.__calc){var k=n.value.replace(/Calculator estimate[^\n]*/,'').trim();n.value=(k?k+'\n\n':'')+window.__calc}});
 })();
 </script>
 </body>
